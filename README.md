@@ -5,6 +5,9 @@ also powers DJFX Looper and QuotaFX. This source edition adds an original native
 MPC skin with three Q-Link knobs and an on-device quick guide. It does not include the shared
 proprietary QuotaFX/DJFX desktop or iOS interface or QuotaScope library.
 
+[COMPA](https://raredata.net/compa) includes a DJFX Looper edition for iPhone and iPad.
+The native MPC and Force effect here is free and works without COMPA.
+
 **Release 1.1.3:** the scope-free Native package passed sound, three-knob control,
 steady-display, Help and test-copy save/reload checks on Akai Force 3.10.0.49.
 Its own package uninstaller and installer were checked on that device; the

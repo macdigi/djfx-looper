@@ -28,7 +28,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "90b63da614db892ec2ef828d8d2831e8fa285f443e3622188546f89a2c9dff99"
+      "sha256": "3c7cfc6c45a6f737d804c4c3bb1fb7d296efad2354a4a0476115beaf6e9e7c4f"
     },
     {
       "path": "benchmarks/force-3.10.0.49-1.1.1.json",
@@ -40,7 +40,7 @@
     },
     {
       "path": "catalog/djfx-looper.json",
-      "sha256": "be03b3dd17f4c727fad77895089ad4914480af1847aea05fdb9e6e068b0888d8"
+      "sha256": "e87d5831cd3aa03d9bb56eb988b4d440b2f91e5ac17349689fcdc29ebe61dc11"
     },
     {
       "path": "core/DJFXKernel.h",
